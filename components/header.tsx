@@ -39,8 +39,8 @@ export function Header() {
         <div className="flex items-center justify-between h-16">
           {/* Logo */}
           <Link href="/" className="flex items-center gap-2">
-            <div className="bg-primary p-2 rounded-lg">
-              <Zap className="h-6 w-6 text-primary-foreground" />
+            <div className=" ">
+              <img src="/tulasi-generator-logo.png" alt="Tulasi Generator Hub Logo" width="45" />
             </div>
             <div>
               <span className="font-bold text-lg text-foreground">Tulasi</span>

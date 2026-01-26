@@ -47,7 +47,7 @@ export default function RootLayout({
   return (
     <html lang="en">
       <head>
-        <script
+        {/* <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{
             __html: JSON.stringify({
@@ -67,6 +67,37 @@ export default function RootLayout({
                 "@type": "State",
                 name: "Odisha",
               },
+              serviceType: ["Generator Rental", "Silent DG Set Rental", "Power Backup Solutions"],
+            }),
+          }}
+        /> */}
+
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify({
+              "@context": "https://schema.org",
+              "@type": "LocalBusiness",
+              "@id": "https://tulasigeneratorhub.in/#business",
+              name: "Tulasi Generator Hub",
+              url: "https://tulasigeneratorhub.in",
+              logo: "https://tulasigeneratorhub.in/tulasi-generator-logo.png",
+              image: "https://tulasigeneratorhub.in/tulasi-generator-logo.png",
+              description: "Tulasi Generator Hub provides generator and silent DG set rental services across Odisha, from 1 kVA to 500 kVA.",
+              telephone: ["+917205128516", "+919583866555"],
+              email: "akshaya76barik@gmail.com",
+              address: {
+                "@type": "PostalAddress",
+                addressLocality: "Bhubaneswar",
+                addressRegion: "Odisha",
+                addressCountry: "IN",
+              },
+              areaServed: {
+                "@type": "AdministrativeArea",
+                name: "Odisha",
+              },
+              priceRange: "$$",
+              sameAs: ["https://www.google.com/maps/place/Tulasi+Generator+Hub"],
               serviceType: ["Generator Rental", "Silent DG Set Rental", "Power Backup Solutions"],
             }),
           }}
