@@ -1,16 +1,16 @@
-import type { Metadata } from "next"
-import { Header } from "@/components/header"
-import { Footer } from "@/components/footer"
-import { WhatsAppFloat } from "@/components/whatsapp-float"
-import { Phone, Mail, MapPin, MessageCircle, Clock } from "lucide-react"
-import { Button } from "@/components/ui/button"
-import { ContactForm } from "@/components/contact-form"
+import type { Metadata } from "next";
+import { Header } from "@/components/header";
+import { Footer } from "@/components/footer";
+import { WhatsAppFloat } from "@/components/whatsapp-float";
+import { Phone, Mail, MapPin, MessageCircle, Clock } from "lucide-react";
+import { Button } from "@/components/ui/button";
+import { ContactForm } from "@/components/contact-form";
 
 export const metadata: Metadata = {
   title: "Contact Us | Generator Rental in Odisha | Tulasi Generator Hub",
   description:
     "Contact Tulasi Generator Hub for generator and DG set rental in Odisha. Call 7205128516 or 9583866555. WhatsApp available. Quick response guaranteed.",
-}
+};
 
 export default function ContactPage() {
   return (
@@ -38,8 +38,7 @@ export default function ContactPage() {
                 <div>
                   <h2 className="text-2xl font-bold text-foreground mb-6">Get In Touch</h2>
                   <p className="text-muted-foreground mb-8">
-                    Ready to power up your project? Contact us today for quick and reliable generator rental services
-                    across Odisha.
+                    Ready to power up your project? Contact us today for quick and reliable generator rental services across Odisha.
                   </p>
                 </div>
 
@@ -67,12 +66,12 @@ export default function ContactPage() {
                     <div>
                       <h3 className="font-semibold text-foreground mb-1">WhatsApp</h3>
                       <a
-                        href="https://wa.me/917205128516?text=Hi%2C%20I%20need%20a%20generator%20on%20rent"
+                        href="https://wa.me/919583866555?text=Hi%2C%20I%20need%20a%20generator%20on%20rent"
                         target="_blank"
                         rel="noopener noreferrer"
                         className="text-green-600 font-medium hover:underline"
                       >
-                        7205128516
+                        9583866555
                       </a>
                       <p className="text-muted-foreground text-sm">Click to chat instantly</p>
                     </div>
@@ -123,7 +122,7 @@ export default function ContactPage() {
                   </Button>
                   <Button asChild size="lg" className="flex-1 bg-green-600 hover:bg-green-700 text-white">
                     <a
-                      href="https://wa.me/917205128516?text=Hi%2C%20I%20need%20a%20generator%20on%20rent"
+                      href="https://wa.me/919583866555?text=Hi%2C%20I%20need%20a%20generator%20on%20rent"
                       target="_blank"
                       rel="noopener noreferrer"
                       className="flex items-center gap-2"
@@ -138,9 +137,7 @@ export default function ContactPage() {
               {/* Contact Form */}
               <div className="bg-card p-8 rounded-2xl border border-border shadow-sm">
                 <h2 className="text-2xl font-bold text-foreground mb-2">Send Us a Message</h2>
-                <p className="text-muted-foreground mb-6">
-                  Fill out the form below and we will get back to you shortly.
-                </p>
+                <p className="text-muted-foreground mb-6">Fill out the form below and we will get back to you shortly.</p>
                 <ContactForm />
               </div>
             </div>
@@ -174,5 +171,5 @@ export default function ContactPage() {
       <Footer />
       <WhatsAppFloat />
     </>
-  )
+  );
 }

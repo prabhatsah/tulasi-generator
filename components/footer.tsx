@@ -1,5 +1,5 @@
-import Link from "next/link"
-import { Phone, Mail, MapPin, MessageCircle, Zap } from "lucide-react"
+import Link from "next/link";
+import { Phone, Mail, MapPin, MessageCircle, Zap } from "lucide-react";
 
 export function Footer() {
   return (
@@ -15,8 +15,7 @@ export function Footer() {
               <span className="font-bold text-lg">Tulasi Generator Hub</span>
             </div>
             <p className="text-secondary-foreground/80 text-sm leading-relaxed">
-              Your trusted partner for reliable generator and silent DG set rental services across Odisha. Powering your
-              needs from 1 kVA to 500 kVA.
+              Your trusted partner for reliable generator and silent DG set rental services across Odisha. Powering your needs from 1 kVA to 500 kVA.
             </p>
           </div>
 
@@ -35,10 +34,7 @@ export function Footer() {
                 </Link>
               </li>
               <li>
-                <Link
-                  href="/service-areas"
-                  className="text-secondary-foreground/80 hover:text-accent transition-colors"
-                >
+                <Link href="/service-areas" className="text-secondary-foreground/80 hover:text-accent transition-colors">
                   Service Areas
                 </Link>
               </li>
@@ -67,26 +63,20 @@ export function Footer() {
             <h3 className="font-semibold text-lg mb-4">Contact Us</h3>
             <ul className="space-y-3 text-sm">
               <li>
-                <a
-                  href="tel:7205128516"
-                  className="flex items-center gap-2 text-secondary-foreground/80 hover:text-accent transition-colors"
-                >
+                <a href="tel:7205128516" className="flex items-center gap-2 text-secondary-foreground/80 hover:text-accent transition-colors">
                   <Phone className="h-4 w-4 text-accent" />
                   7205128516
                 </a>
               </li>
               <li>
-                <a
-                  href="tel:9583866555"
-                  className="flex items-center gap-2 text-secondary-foreground/80 hover:text-accent transition-colors"
-                >
+                <a href="tel:9583866555" className="flex items-center gap-2 text-secondary-foreground/80 hover:text-accent transition-colors">
                   <Phone className="h-4 w-4 text-accent" />
                   9583866555
                 </a>
               </li>
               <li>
                 <a
-                  href="https://wa.me/917205128516"
+                  href="https://wa.me/919583866555"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="flex items-center gap-2 text-secondary-foreground/80 hover:text-accent transition-colors"
@@ -118,5 +108,5 @@ export function Footer() {
         </div>
       </div>
     </footer>
-  )
+  );
 }

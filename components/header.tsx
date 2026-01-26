@@ -1,19 +1,19 @@
-"use client"
+"use client";
 
-import { useState } from "react"
-import Link from "next/link"
-import { Phone, MessageCircle, Menu, X, Zap } from "lucide-react"
-import { Button } from "@/components/ui/button"
+import { useState } from "react";
+import Link from "next/link";
+import { Phone, MessageCircle, Menu, X, Zap } from "lucide-react";
+import { Button } from "@/components/ui/button";
 
 const navigation = [
   { name: "Home", href: "/" },
   { name: "Services", href: "/services" },
   { name: "Service Areas", href: "/service-areas" },
   { name: "Contact", href: "/contact" },
-]
+];
 
 export function Header() {
-  const [mobileMenuOpen, setMobileMenuOpen] = useState(false)
+  const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
 
   return (
     <header className="sticky top-0 z-50 bg-card/95 backdrop-blur-sm border-b border-border">
@@ -51,11 +51,7 @@ export function Header() {
           {/* Desktop Navigation */}
           <nav className="hidden lg:flex items-center gap-8">
             {navigation.map((item) => (
-              <Link
-                key={item.name}
-                href={item.href}
-                className="text-foreground hover:text-primary transition-colors font-medium"
-              >
+              <Link key={item.name} href={item.href} className="text-foreground hover:text-primary transition-colors font-medium">
                 {item.name}
               </Link>
             ))}
@@ -71,7 +67,7 @@ export function Header() {
             </Button>
             <Button asChild size="sm" className="bg-green-600 hover:bg-green-700 text-white">
               <a
-                href="https://wa.me/917205128516?text=Hi%2C%20I%20need%20a%20generator%20on%20rent"
+                href="https://wa.me/919583866555?text=Hi%2C%20I%20need%20a%20generator%20on%20rent"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="flex items-center gap-2"
@@ -111,7 +107,7 @@ export function Header() {
                 </Button>
                 <Button asChild className="bg-green-600 hover:bg-green-700 text-white">
                   <a
-                    href="https://wa.me/917205128516?text=Hi%2C%20I%20need%20a%20generator%20on%20rent"
+                    href="https://wa.me/919583866555?text=Hi%2C%20I%20need%20a%20generator%20on%20rent"
                     target="_blank"
                     rel="noopener noreferrer"
                     className="flex items-center gap-2"
@@ -126,5 +122,5 @@ export function Header() {
         )}
       </div>
     </header>
-  )
+  );
 }

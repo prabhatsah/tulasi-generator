@@ -1,5 +1,5 @@
-import { Phone, MessageCircle } from "lucide-react"
-import { Button } from "@/components/ui/button"
+import { Phone, MessageCircle } from "lucide-react";
+import { Button } from "@/components/ui/button";
 
 export function CTASection() {
   return (
@@ -7,8 +7,7 @@ export function CTASection() {
       <div className="container mx-auto px-4 text-center">
         <h2 className="text-3xl md:text-4xl font-bold mb-4">Need a Generator on Rent?</h2>
         <p className="text-primary-foreground/80 max-w-2xl mx-auto mb-8">
-          Get in touch with us today for the best generator rental services in Odisha. We offer competitive rates and
-          quick delivery.
+          Get in touch with us today for the best generator rental services in Odisha. We offer competitive rates and quick delivery.
         </p>
 
         <div className="flex flex-col sm:flex-row gap-4 justify-center">
@@ -20,7 +19,7 @@ export function CTASection() {
           </Button>
           <Button asChild size="lg" className="bg-green-600 hover:bg-green-700 text-white">
             <a
-              href="https://wa.me/917205128516?text=Hi%2C%20I%20need%20a%20generator%20on%20rent"
+              href="https://wa.me/919583866555?text=Hi%2C%20I%20need%20a%20generator%20on%20rent"
               target="_blank"
               rel="noopener noreferrer"
               className="flex items-center gap-2"
@@ -39,5 +38,5 @@ export function CTASection() {
         </p>
       </div>
     </section>
-  )
+  );
 }

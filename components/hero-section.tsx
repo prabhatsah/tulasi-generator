@@ -36,7 +36,7 @@ export function HeroSection() {
               </Button>
               <Button asChild size="lg" className="bg-green-600 hover:bg-green-700 text-white">
                 <a
-                  href="https://wa.me/917205128516?text=Hi%2C%20I%20need%20a%20generator%20on%20rent"
+                  href="https://wa.me/919583866555?text=Hi%2C%20I%20need%20a%20generator%20on%20rent"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="flex items-center gap-2"
